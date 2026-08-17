@@ -1,0 +1,44 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ── Virtual envs / IDE / OS ────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Regenerable model artefacts (rebuild with: python -m src.train) ──
+models/*.joblib
+models/*.npy
+# keep metrics.json so the README/performance panel shows numbers without retraining
+
+# ── Generated training corpus (rebuild with: python -m src.train) ──
+data/dataset.csv
+
+# ── Runtime scan log (contains URLs YOU scan — never commit) ──
+data/*.db
+*.sqlite
+*.sqlite3
+
+# ── Streamlit / Jupyter cruft ───────────────────────────
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+# ── Secrets / env ───────────────────────────────────────
+.env
+.env.*
+*.key
+*.pem

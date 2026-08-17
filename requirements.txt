@@ -1,0 +1,14 @@
+streamlit>=1.36
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+plotly
+folium
+streamlit-folium
+flask
+flask-cors
+requests
+joblib
+python-whois

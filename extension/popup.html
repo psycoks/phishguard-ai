@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{width:330px;margin:0;font:14px system-ui,sans-serif;background:#0b1220;color:#e8eefc}
+.h{padding:14px 16px;border-bottom:1px solid #1f2f4d;font-weight:700}
+.b{padding:16px}
+.score{font-size:40px;font-weight:800}
+.badge{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:700;font-size:12px}
+ul{padding-left:18px;color:#c7d3ea}
+input{width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid #1f2f4d;background:#101a2e;color:#e8eefc}
+button{margin-top:8px;width:100%;padding:9px;border:0;border-radius:8px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer}
+.u{font-size:11px;color:#8fa3c4;word-break:break-all}
+</style></head><body>
+<div class="h">🛡️ PhishGuard AI</div>
+<div class="b">
+  <div id="score" class="score">…</div>
+  <div id="verdict" class="badge">scanning</div>
+  <div id="url" class="u"></div>
+  <h4>Why?</h4><ul id="reasons"><li>—</li></ul>
+  <input id="manual" placeholder="Paste a URL to scan manually"/>
+  <button id="go">Scan manually</button>
+</div><script src="popup.js"></script></body></html>
